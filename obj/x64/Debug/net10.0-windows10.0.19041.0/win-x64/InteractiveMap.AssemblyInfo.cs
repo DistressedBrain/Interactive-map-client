@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("InteractiveMap")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e0865a9a8232e64bb995983882b0c0b9a61ab539")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0a7b40c119cc8407627fbdd71b11c4e99112a18d")]
 [assembly: System.Reflection.AssemblyProductAttribute("InteractiveMap")]
 [assembly: System.Reflection.AssemblyTitleAttribute("InteractiveMap")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
